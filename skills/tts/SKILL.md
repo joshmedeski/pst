@@ -16,9 +16,11 @@ Recognize these tokens in the arguments, in any order:
 - `always` — turn on always-mode. `always verbose` also turns on narration.
 - `verbose` **without** `always` — narrate the CURRENT turn only (one-shot);
   write no state.
-- No recognized token → treat the whole argument as literal text to speak
-  (or, with no argument at all, summarize the recent conversation). This is the
-  original behavior.
+- `conversation` — summarize the entire conversation instead of just the
+  latest response.
+- No argument → summarize only your latest response (the last assistant
+  message before this invocation). Do not recap earlier turns.
+- Any other argument → treat it as literal text to speak.
 
 `pst-voice` is on the plugin's PATH. Set/clear state with:
 

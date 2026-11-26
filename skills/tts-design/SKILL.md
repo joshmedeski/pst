@@ -17,7 +17,7 @@ The voice description is usually mixed into other instructions. Split it out:
 
 | User says | `--design` | Spoken text |
 |---|---|---|
-| "summarize this and give me a calm and somber" | `calm and somber` | a summary of the recent work |
+| "summarize this and give me a calm and somber" | `calm and somber` | a summary of the latest response |
 | "read the error back like a grumpy old man, slowly" | `grumpy old man, slow pace` | the error, conversationally |
 | "say 'ship it' as an excited young woman" | `excited young woman` | `ship it` |
 

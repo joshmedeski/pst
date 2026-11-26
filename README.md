@@ -200,7 +200,8 @@ throughout a session instead of only when asked:
 
 | Command | What it does |
 |---|---|
-| `/pst:tts` | Summarize + speak once (default). |
+| `/pst:tts` | Summarize the latest response + speak once (default). |
+| `/pst:tts conversation` | Summarize the whole conversation + speak once. |
 | `/pst:tts verbose` | Narrate the current task aloud (one-shot). |
 | `/pst:tts always` | Speak a short summary at the end of every turn. |
 | `/pst:tts always verbose` | Continuous spoken companion — narrates as it works. |
